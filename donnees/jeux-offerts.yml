@@ -816,3 +816,90 @@ jeux:
       - "Seulement du bois mort tombé au sol : on ne casse jamais de branche sur un arbre."
       - "Pas de brindilles épineuses, cassantes en pointe ou moisies ; on se lave les mains après le jeu."
     fin: "À la fin, le groupe construit ensemble, avec toutes les brindilles, une cabane miniature ou un dessin sur le sol, puis les remet là où il les a trouvées."
+
+  - id: passe-dessus-passe-dessous
+    ajoute: "2026-12-01"
+    nom: Passe-dessus, passe-dessous
+    accroche: "Un relais de ballon en colonne où le ballon passe une fois par-dessus la tête, une fois entre les jambes : toute l'équipe joue en même temps."
+    age_min: 5
+    age_max: 12
+    joueurs: [8, 30]
+    duree: 15
+    lieux: [exterieur, cour, gymnase, jardin, plage]
+    moments: [defoulement]
+    energie: moyenne
+    materiel_tags: [ballon, plots]
+    but: "Faire remonter le ballon de l'avant à l'arrière de la colonne, puis ramener toute l'équipe derrière la ligne d'arrivée avant les autres."
+    materiel:
+      - "Un ballon par équipe (ballon de baudruche pour les petits, ballon mou ensuite)"
+      - "Deux plots par équipe : un pour le départ, un pour l'arrivée, à 8 ou 10 m"
+    versions:
+      - lieu: "Dans la cour, au jardin ou sur la plage"
+        espace: "Un terrain plat de 10 m de long, avec 2 m entre deux colonnes"
+        mise_en_place: "Formez des équipes de 5 à 8 joueurs. Chaque équipe se met en colonne derrière son plot de départ, chacun à un pas de celui de devant, jambes écartées. Le premier tient le ballon."
+        deroulement:
+          - "Au signal, le premier passe le ballon par-dessus sa tête au deuxième, qui le passe entre ses jambes au troisième, qui le passe par-dessus sa tête au quatrième, et ainsi de suite : dessus, dessous, dessus, dessous."
+          - "Quand le ballon arrive au dernier, celui-ci court avec le ballon jusqu'à l'avant de la colonne et devient le premier. Toute la colonne avance d'un pas."
+          - "On recommence, en commençant toujours par « dessus »."
+          - "Quand le premier joueur de départ se retrouve à nouveau en tête, l'équipe a fini son tour : tout le monde court ensemble jusqu'au plot d'arrivée et s'assoit derrière."
+      - lieu: "Au gymnase ou en salle"
+        espace: "Une salle dégagée, avec des colonnes bien espacées"
+        mise_en_place: "Même installation, avec des ballons de baudruche ou des balles en mousse."
+        deroulement:
+          - "Même jeu, mais le dernier rejoint l'avant en marchant en canard ou à cloche-pied, au lieu de courir."
+          - "Variante coopérative : une seule grande colonne pour tout le groupe, et l'on chronomètre le tour pour essayer de battre son record."
+    regles:
+      - "On passe le ballon de main en main, on ne le lance jamais."
+      - "Si le ballon tombe, celui qui l'a fait tomber le ramasse et reprend la passe là où elle s'est arrêtée."
+      - "On respecte l'ordre dessus, dessous : un oubli, et l'on refait la passe."
+      - "Le dernier court sur le côté de sa colonne, jamais dans celle des autres."
+    adapter:
+      - "5-6 ans : seulement « par-dessus la tête », avec un ballon de baudruche, et sans course finale."
+      - "7-9 ans : le jeu classique, dessus et dessous."
+      - "10-12 ans : on ajoute « sur le côté » (on se tourne pour passer le ballon par la gauche, puis par la droite), et deux ballons qui se suivent dans la colonne."
+    securite:
+      - "Un ballon léger ou mou, pour ne blesser personne en le passant au-dessus de la tête."
+      - "Assez d'espace entre les colonnes pour que les coureurs ne se croisent pas."
+    fin: "Pour finir, toutes les équipes forment une seule colonne géante, et le groupe entier essaie de faire passer le ballon jusqu'au bout sans le faire tomber."
+
+  - id: foulard-qui-tombe
+    ajoute: "2026-12-03"
+    nom: Le foulard qui tombe
+    accroche: "L'adulte lance un foulard en l'air et dit un prénom : l'enfant appelé doit le rattraper avant qu'il ne touche le sol. Un jeu d'écoute et de réflexes, dès 3 ans."
+    age_min: 3
+    age_max: 8
+    joueurs: [5, 15]
+    duree: 10
+    lieux: [interieur, gymnase, jardin]
+    moments: [connaissance, fete]
+    energie: moyenne
+    materiel_tags: [foulards]
+    but: "Rattraper le foulard quand on entend son prénom, avant qu'il ne tombe par terre."
+    materiel:
+      - "Un foulard léger, en voile ou en mousseline, qui tombe lentement (un deuxième pour les grands)"
+    versions:
+      - lieu: "À l'intérieur ou au gymnase"
+        espace: "Une salle dégagée, sans meuble au milieu, ou un salon dont on a poussé la table"
+        mise_en_place: "Les enfants forment un grand cercle, debout, à deux pas de l'adulte qui se tient au centre avec le foulard."
+        deroulement:
+          - "L'adulte lance le foulard bien haut au-dessus de sa tête et dit un prénom : « Inès ! »"
+          - "Inès s'élance et essaie d'attraper le foulard avant qu'il ne touche le sol. Les autres restent à leur place."
+          - "Si elle l'attrape, elle prend la place du lanceur au centre et lance à son tour en disant un autre prénom. Sinon, elle rend le foulard et l'adulte relance pour quelqu'un d'autre."
+          - "Chacun doit être appelé au moins une fois : le lanceur choisit un enfant qui n'a pas encore couru."
+      - lieu: "Au jardin"
+        espace: "Une pelouse, par temps sans vent"
+        mise_en_place: "Même installation, avec un cercle un peu plus petit, car le foulard tombe plus vite dehors."
+        deroulement:
+          - "Même jeu. S'il y a un peu d'air, le lanceur dit le prénom avant de lancer, pour laisser le temps de partir."
+    regles:
+      - "On ne part qu'en entendant son prénom."
+      - "On attrape le foulard avec les mains, sans pousser personne."
+      - "Personne n'est éliminé : celui qui manque le foulard reste dans le cercle et sera rappelé plus tard."
+    adapter:
+      - "3-4 ans : l'adulte reste toujours le lanceur, lance très haut et dit le prénom avant de lancer. L'enfant a le droit de laisser le foulard toucher le sol une fois."
+      - "5-6 ans : l'enfant qui attrape devient lanceur, et le cercle s'agrandit d'un pas."
+      - "7-8 ans : au lieu d'un prénom, le lanceur annonce une couleur de vêtement (« Tous ceux qui ont du bleu ! ») et le premier qui attrape gagne, ou il lance deux foulards et dit deux prénoms."
+    securite:
+      - "Un seul enfant court à la fois vers le centre, sauf dans la version à deux foulards, réservée aux plus grands avec un grand cercle."
+      - "Rien au sol dans le cercle, et pas de chaussettes sur un parquet glissant."
+    fin: "Pour finir, l'adulte lance autant de foulards qu'il en a et dit « Tout le monde ! » : chacun essaie d'en attraper un, puis on les range ensemble dans le sac."
