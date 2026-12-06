@@ -15,3 +15,7 @@ reels:
     - {id: 142380, url: "https://cdn.pixabay.com/video/2022/12/10/142380-779987439_medium.mp4", page: "https://pixabay.com/videos/id-142380/"}
     - {id: 141704, url: "https://cdn.pixabay.com/video/2022/12/05/141704-778335058_medium.mp4", page: "https://pixabay.com/videos/id-141704/"}
     - {id: 141964, url: "https://cdn.pixabay.com/video/2022/12/07/141964-778907198_medium.mp4", page: "https://pixabay.com/videos/id-141964/"}
+  "2026-12-06":  # Chasse au trésor d'anniversaire
+    - {id: 40154, url: "https://cdn.pixabay.com/video/2020/05/25/40154-424912072_medium.mp4", page: "https://pixabay.com/videos/id-40154/"}
+    - {id: 186512, url: "https://cdn.pixabay.com/video/2023/10/25/186512-878145188_medium.mp4", page: "https://pixabay.com/videos/id-186512/"}
+    - {id: 33237, url: "https://cdn.pixabay.com/video/2020/03/04/33237-396487898_medium.mp4", page: "https://pixabay.com/videos/id-33237/"}
