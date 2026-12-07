@@ -903,3 +903,86 @@ jeux:
       - "Un seul enfant court à la fois vers le centre, sauf dans la version à deux foulards, réservée aux plus grands avec un grand cercle."
       - "Rien au sol dans le cercle, et pas de chaussettes sur un parquet glissant."
     fin: "Pour finir, l'adulte lance autant de foulards qu'il en a et dit « Tout le monde ! » : chacun essaie d'en attraper un, puis on les range ensemble dans le sac."
+
+  - id: chasse-aux-points-communs
+    ajoute: "2026-12-08"
+    nom: La chasse aux points communs
+    accroche: "Chacun part avec une feuille de petites missions, « Trouve quelqu'un qui… », et doit aller parler à tout le groupe pour la remplir. Idéal le premier jour."
+    age_min: 6
+    age_max: 14
+    joueurs: [8, 30]
+    duree: 15
+    lieux: [interieur, exterieur, cour, jardin]
+    moments: [connaissance]
+    energie: moyenne
+    materiel_tags: [papier]
+    but: "Remplir sa feuille en trouvant, pour chaque case, une personne différente qui correspond."
+    materiel:
+      - "Une feuille par joueur avec 9 cases (une grille de 3 sur 3), préparée à l'avance"
+      - "Un crayon par joueur, et un support rigide (carton, livre) si l'on joue debout"
+    versions:
+      - lieu: "En salle ou dehors"
+        espace: "Une salle ou un coin de cour où tout le monde peut circuler librement"
+        mise_en_place: "Dans chaque case de la feuille, écrivez une mission courte : « Trouve quelqu'un qui… a un animal à la maison », « … est né le même mois que toi », « … aime les épinards », « … a déjà dormi sous une tente », « … sait siffler », « … a les yeux de la même couleur que toi », « … joue d'un instrument », « … a un frère ou une sœur plus petit », « … a la même pointure que toi ». Distribuez une feuille et un crayon à chacun."
+        deroulement:
+          - "Au signal, chacun va voir un autre joueur, se présente et lui pose une question de sa feuille : « Est-ce que tu sais siffler ? »"
+          - "Si la réponse est oui, le joueur écrit le prénom de l'autre dans la case (ou l'autre l'écrit lui-même). Si c'est non, on pose une autre question."
+          - "Un même prénom ne peut servir qu'une seule fois sur une feuille : il faut parler à beaucoup de monde."
+          - "Le premier qui remplit une ligne crie « Points communs ! », mais le jeu continue jusqu'à ce que tout le monde ait au moins une ligne, ou au bout de dix minutes."
+    regles:
+      - "On se présente avant de poser sa question."
+      - "On répond honnêtement, et l'on a le droit de ne pas répondre à une question qui gêne."
+      - "Un prénom par feuille, une seule fois."
+      - "On ne montre pas sa feuille pour faire remplir toutes les cases d'un coup : une question à la fois."
+    adapter:
+      - "6-7 ans : des cases avec un dessin à la place du texte (un chat, une tente, un gâteau d'anniversaire), et un adulte qui aide à écrire les prénoms. Six cases suffisent."
+      - "8-10 ans : la grille de neuf cases, avec des missions simples."
+      - "11-14 ans : des missions plus originales (« … a déjà vu une étoile filante », « … connaît une blague par cœur ») et une case libre à inventer par le joueur."
+    securite:
+      - "Évitez toute mission qui touche au corps, au poids, à l'argent ou à la famille de façon intrusive : chacun doit pouvoir répondre sans gêne."
+      - "Dehors, délimitez l'espace pour que personne ne s'éloigne du groupe."
+    fin: "Pour finir, tout le monde s'assoit en cercle, et chacun présente au groupe un point commun qu'il a découvert avec quelqu'un : « Avec Lucas, on a tous les deux un chat ! »"
+
+  - id: crepes-et-chapeaux
+    ajoute: "2026-12-10"
+    nom: Crêpes et chapeaux
+    accroche: "Des plots partout sur le terrain : une équipe les met debout comme des chapeaux, l'autre les retourne comme des crêpes. Une minute pour en avoir le plus."
+    age_min: 5
+    age_max: 12
+    joueurs: [6, 30]
+    duree: 15
+    lieux: [exterieur, cour, gymnase, jardin, plage]
+    moments: [defoulement]
+    energie: forte
+    materiel_tags: [plots]
+    but: "Avoir, au coup de sifflet final, le plus de plots tournés du côté de son équipe."
+    materiel:
+      - "Une vingtaine de plots coupelles (ou de gobelets en plastique), deux par joueur environ"
+      - "Un chronomètre ou une montre, et un sifflet"
+    versions:
+      - lieu: "Dans la cour, au gymnase ou au jardin"
+        espace: "Un terrain de 15 m sur 15 environ, sans obstacle"
+        mise_en_place: "Formez deux équipes. Éparpillez les plots sur tout le terrain, moitié posés à l'endroit (les chapeaux), moitié posés à l'envers (les crêpes). Chaque équipe se place sur une ligne, d'un côté du terrain."
+        deroulement:
+          - "L'équipe des chapeaux doit mettre les plots à l'endroit, pointe vers le ciel. L'équipe des crêpes doit les retourner, à plat comme une crêpe."
+          - "Au coup de sifflet, tout le monde entre sur le terrain et retourne autant de plots que possible pendant une minute, en courant de l'un à l'autre."
+          - "Au second coup de sifflet, tout le monde s'arrête, les mains sur la tête. On compte ensemble les chapeaux et les crêpes."
+          - "On rejoue en échangeant les rôles, puis on additionne les deux manches."
+      - lieu: "Sur la plage"
+        espace: "Du sable tassé, loin de l'eau"
+        mise_en_place: "Même jeu, avec des gobelets en plastique à la place des plots."
+        deroulement:
+          - "Même jeu. Sur le sable, on retourne les gobelets sans les enfoncer."
+    regles:
+      - "On retourne un seul plot à la fois, avec la main."
+      - "On ne garde pas un plot dans la main et on ne le déplace pas : on le retourne là où il est."
+      - "On ne bouscule personne et on ne bloque pas un plot avec le pied."
+      - "Au coup de sifflet final, on lâche tout immédiatement."
+    adapter:
+      - "5-6 ans : des manches de 30 secondes et moins de plots, avec un adulte qui compte à voix haute."
+      - "7-9 ans : le jeu classique, une minute par manche."
+      - "10-12 ans : on ajoute deux plots dorés ou d'une autre couleur qui valent trois points, et l'on joue en trois manches."
+    securite:
+      - "Un terrain sans obstacle ni mur trop proche : les joueurs courent tête baissée vers les plots."
+      - "Rappelez avant chaque manche qu'on regarde autour de soi avant de se pencher, pour éviter les chocs de tête."
+    fin: "Pour finir, les deux équipes jouent ensemble contre la montre : tout le groupe met tous les plots en chapeaux le plus vite possible, et l'on essaie de battre son temps."

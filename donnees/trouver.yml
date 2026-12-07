@@ -373,6 +373,26 @@ pages:
       - ["Comment éviter que le défoulement tourne à la bagarre ?", "Une règle claire sur le contact (on touche, on ne pousse pas), un arbitre, et un jeu calme juste après."]
       - ["Combien de temps faut-il pour défouler un groupe ?", "Quinze à vingt minutes de jeu actif suffisent souvent à changer l'ambiance."]
 
+  - slug: jeux-pour-patienter
+    onglet: moment
+    puce: Pour patienter
+    filtre: {moment: attente}
+    titre_page: "Jeux pour patienter avec des enfants : file d'attente, salle d'attente, transport"
+    h1: Jeux pour patienter avec des enfants
+    intro: >-
+      Une file au musée, un car en retard, une salle d'attente, le temps que le dernier groupe arrive : avec des
+      enfants, l'attente devient vite le moment où tout dérape. Ces jeux se lancent en une phrase, sans matériel ou
+      presque, et se jouent sur place, debout ou assis, sans gêner les autres. Ils transforment dix minutes perdues
+      en dix minutes de jeu.
+    conseils:
+      - "Lancez le jeu dès que l'attente commence, avant que l'agitation ne s'installe."
+      - "Gardez deux ou trois jeux en tête, du plus calme au plus vivant, et changez dès que l'un s'essouffle."
+      - "Dans un lieu public, choisissez les jeux à voix basse et restez groupés autour de l'adulte."
+    faq:
+      - ["Quel jeu sans matériel pour une file d'attente ?", "Ni oui ni non, les vingt questions ou l'œil de lynx : on joue debout, à voix basse, sans bouger."]
+      - ["Comment occuper un groupe quand le car est en retard ?", "Un jeu de devinettes en cercle, puis un petit bac à l'oral par thème. Désignez un enfant gardien du temps."]
+      - ["Combien de temps tient un jeu d'attente ?", "Cinq à dix minutes. Au-delà, changez de jeu plutôt que de forcer."]
+
   - slug: veillee
     onglet: moment
     puce: Veillée
