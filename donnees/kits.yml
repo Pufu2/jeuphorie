@@ -357,6 +357,46 @@ kits:
       - Arbres de Noël de CSE et d'associations, jusqu'à 120 enfants
       - De 4 à 11 ans, avec des versions pour chaque âge
 
+  - id: kit-epiphanie
+    titre: Le grand jeu des rois mages
+    titre_seo: Grand jeu de l'Épiphanie à imprimer pour enfants
+    univers: fetes
+    publics: [accueils, ecoles, associations]
+    fete: noel
+    etat: en_vente
+    sortie: 2027-01-02
+    prix: '12'
+    paiement: ''
+    accroche: Les nuages ont caché l'étoile et la caravane des rois s'est perdue. Six étapes pour retrouver les six rayons de l'étoile.
+    age: 4 à 11 ans
+    joueurs: 6 à 120 enfants
+    duree: 2 h à 3 h
+    lieu: Salle, maison ou cour
+    preparation: 1 à 2 heures
+    pages: 33
+    contenu:
+      - Le parchemin des rois mages et le déroulé de l'après-midi
+      - 6 étapes sur la route de l'étoile, de la mosaïque au message codé
+      - La rotation pour 20 à 40 enfants et la version fête des rois pour 40 à 120
+      - 3 jeux complémentaires, la couronne à fabriquer, la galette partagée
+      - Mosaïques en pixels, message codé, affiches de l'étoile, cartes de caravanier, diplômes
+    description: |
+      Une nuit de tempête, les nuages ont caché l'étoile que suivaient Gaspard, Melchior et Balthazar, et leur caravane s'est perdue dans le désert. Les enfants forment des caravanes et partent à la recherche des six rayons de l'étoile : la mosaïque du palais, les bagages des chameaux, les trésors du coffre de Melchior, la course des couronnes, la tempête de sable et le message codé de l'étoile.
+
+      Le kit fonctionne à toutes les échelles : une famille réunie le dimanche de l'Épiphanie, une école ou un accueil de loisirs avec une rotation pour 20 à 40 enfants, ou une fête de quartier, de paroisse ou d'association, avec une version en stands pour 40 à 120 enfants. Une page explique comment le présenter comme un conte de la tradition dans une école publique ou un accueil laïque.
+
+      L'après-midi se termine autour de la galette : chacun décore sa couronne, puis la lettre des rois nomme les enfants mages d'honneur.
+    deroule:
+      - Le parchemin des rois mages et la formation des caravanes.
+      - Six étapes de 10 minutes, en rotation ou en stands.
+      - "L'étoile est rallumée : la caravane retrouve sa route."
+      - Les couronnes, puis la galette des rois.
+      - La lettre des rois et les diplômes de mage d'honneur.
+    pour_qui:
+      - Familles, écoles et accueils de loisirs
+      - Fêtes de quartier, de paroisse et d'associations, jusqu'à 120 enfants
+      - De 4 à 11 ans, avec des versions pour chaque âge
+
   - id: kit-carnaval
     titre: Le grand bal du carnaval
     titre_seo: "Jeux de carnaval à imprimer : le grand bal"
