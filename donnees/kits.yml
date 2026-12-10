@@ -366,7 +366,7 @@ kits:
     etat: en_vente
     sortie: 2027-01-02
     prix: '12'
-    paiement: ''
+    paiement: 'https://buy.stripe.com/dRmcN57SdgvR4re7cjbMQ0B'
     accroche: Les nuages ont caché l'étoile et la caravane des rois s'est perdue. Six étapes pour retrouver les six rayons de l'étoile.
     age: 4 à 11 ans
     joueurs: 6 à 120 enfants
