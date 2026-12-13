@@ -19,3 +19,8 @@ reels:
     - {id: 40154, url: "https://cdn.pixabay.com/video/2020/05/25/40154-424912072_medium.mp4", page: "https://pixabay.com/videos/id-40154/"}
     - {id: 186512, url: "https://cdn.pixabay.com/video/2023/10/25/186512-878145188_medium.mp4", page: "https://pixabay.com/videos/id-186512/"}
     - {id: 33237, url: "https://cdn.pixabay.com/video/2020/03/04/33237-396487898_medium.mp4", page: "https://pixabay.com/videos/id-33237/"}
+  "2026-12-13":  # L'attelage du père Noël
+    - {id: 328171, url: "https://cdn.pixabay.com/video/2026/01/16/328171_medium.mp4", page: "https://pixabay.com/videos/id-328171/"}
+    - {id: 328170, url: "https://cdn.pixabay.com/video/2026/01/16/328170_medium.mp4", page: "https://pixabay.com/videos/id-328170/"}
+    - {id: 387358, url: "https://cdn.pixabay.com/video/2026/11/05/387358_medium.mp4", page: "https://pixabay.com/videos/id-387358/"}
+    - {id: 328172, url: "https://cdn.pixabay.com/video/2026/01/16/328172_medium.mp4", page: "https://pixabay.com/videos/id-328172/"}
