@@ -986,3 +986,102 @@ jeux:
       - "Un terrain sans obstacle ni mur trop proche : les joueurs courent tête baissée vers les plots."
       - "Rappelez avant chaque manche qu'on regarde autour de soi avant de se pencher, pour éviter les chocs de tête."
     fin: "Pour finir, les deux équipes jouent ensemble contre la montre : tout le groupe met tous les plots en chapeaux le plus vite possible, et l'on essaie de battre son temps."
+
+  - id: droles-de-betes-pliees
+    ajoute: "2026-12-15"
+    nom: Les drôles de bêtes pliées
+    accroche: "Une feuille pliée en trois, trois dessinateurs qui ne voient pas ce que les autres ont dessiné : on déplie, et une bête impossible apparaît."
+    age_min: 4
+    age_max: 12
+    joueurs: [2, 12]
+    duree: 15
+    lieux: [interieur, voiture]
+    moments: [calme, attente, veillee]
+    energie: calme
+    materiel_tags: [papier]
+    but: "Inventer à plusieurs, sans se concerter, des bêtes extraordinaires, puis leur trouver un nom et une histoire."
+    materiel:
+      - "Une feuille de papier par joueur, pliée en trois bandes égales, dans le sens de la hauteur"
+      - "Des crayons de couleur ou des feutres"
+      - "En voiture : un carnet rigide ou un livre posé sur les genoux pour s'appuyer"
+    histoire: "Personne n'a jamais vu ces animaux-là. Ils vivent au fond des feuilles pliées et n'apparaissent qu'au moment où l'on déplie le papier : une tête de hibou, un ventre de baleine, des pattes de poule… Chaque partie fait naître une nouvelle espèce, et c'est à vous de lui trouver un nom."
+    versions:
+      - lieu: "À la maison, à table ou en veillée"
+        espace: "Une table où chacun a de la place pour sa feuille, assis en rond"
+        mise_en_place: "Chaque joueur reçoit une feuille pliée en trois, ouverte sur la bande du haut, et des crayons. Expliquez les trois parties de la bête : en haut la tête, au milieu le corps, en bas les pattes. Montrez une fois comment replier sa feuille pour cacher son dessin."
+        deroulement:
+          - "Chacun dessine une tête dans la bande du haut : d'animal, de monstre gentil, de robot ou complètement inventée. On cache son dessin avec sa main."
+          - "On prolonge le cou de deux petits traits qui dépassent juste sur la bande du milieu, puis on replie la feuille pour que la tête ne se voie plus."
+          - "Au signal, chacun passe sa feuille à son voisin de gauche, sans regarder ce qu'il y a dessous."
+          - "Chacun dessine un corps en partant des deux petits traits : ailes, carapace, écailles, rayures… Il fait à son tour dépasser deux traits pour les pattes, replie et passe la feuille."
+          - "Le troisième dessinateur ajoute les pattes, les pieds, les roues ou la queue, sans déplier."
+          - "On rend chaque feuille à celui qui a dessiné la tête. Au compte de trois, tout le monde déplie en même temps et montre sa bête au groupe."
+          - "Chaque créateur donne un nom à sa bête en mélangeant les trois morceaux (un « hibaleinoule », par exemple) et dit ce qu'elle mange ou où elle vit."
+      - lieu: "En voiture"
+        espace: "Sur la banquette arrière, deux ou trois enfants côte à côte"
+        mise_en_place: "Préparez les feuilles pliées avant de partir, glissées dans un carnet rigide. Le conducteur ne joue jamais à ce jeu : le passager adulte, s'il y en a un, peut dessiner une partie et faire passer les feuilles."
+        deroulement:
+          - "Même jeu, à deux ou à trois. À deux, on joue avec deux feuilles en même temps et chacun dessine deux parties sur deux feuilles différentes."
+          - "Pour passer la feuille, on la tend à son voisin seulement quand la voiture roule tranquillement, jamais en se détachant ou en se penchant vers l'avant."
+          - "À l'arrivée ou à la pause, on déplie toutes les bêtes et on les montre à toute la famille."
+    regles:
+      - "On ne regarde jamais sous le pli avant la fin. Si on a vu par erreur, on le dit et l'on dessine quand même."
+      - "Il n'y a pas de dessin raté : une bête mal dessinée est souvent la plus drôle."
+      - "On se moque de la bête, jamais du dessinateur."
+      - "On laisse toujours dépasser les petits traits pour que la partie suivante puisse s'accrocher."
+    adapter:
+      - "4-5 ans : on joue à deux avec un adulte, sur une feuille pliée en deux seulement (le haut et le bas). L'adulte rappelle à chaque fois ce qu'il faut dessiner : « Maintenant, les pattes ! »"
+      - "6-8 ans : le jeu tel quel, en trois parties, puis on cherche ensemble le nom de chaque bête."
+      - "9-12 ans : la feuille est pliée en quatre (tête, corps, pattes, et une bande pour le décor où vit la bête), et chacun écrit au dos une petite fiche d'identité : nom, taille, cri, nourriture préférée."
+    securite:
+      - "En voiture, chacun reste attaché et assis dans son siège pour dessiner et pour passer les feuilles."
+      - "Préférez des feutres bouchonnés ou des crayons courts : un crayon bien taillé tenu en l'air peut blesser au premier coup de frein."
+    fin: "Toutes les bêtes rejoignent le même zoo imaginaire : on les aligne sur la table ou on les accroche au mur, et chacun vote pour celle qu'il aimerait adopter, en expliquant pourquoi."
+
+  - id: furet
+    ajoute: "2026-12-17"
+    nom: Le furet
+    accroche: "Assis en rond, on fait courir un petit objet de main en main en chantant la vieille ronde du furet. Au milieu, un joueur doit deviner où il se cache."
+    age_min: 3
+    age_max: 8
+    joueurs: [6, 20]
+    duree: 15
+    lieux: [interieur, exterieur, jardin]
+    moments: [calme, veillee, attente]
+    energie: calme
+    materiel_tags: [sans-materiel]
+    but: "Faire passer le furet en secret le long du cercle sans que le chercheur, au centre, découvre qui le tient."
+    materiel:
+      - "Un petit objet qui tient dans une main fermée : une noix, un gros bouchon, une bague de rideau, un galet"
+      - "Pour les plus grands : une ficelle de 3 à 5 m, nouée en boucle, avec un anneau enfilé dessus"
+    histoire: "Le furet est un petit animal vif qui file dans les bois sans qu'on puisse jamais l'attraper. Ici, le furet court de main en main : il est passé par ici, il repassera par là… Celui qui est au milieu du bois a l'oreille fine et l'œil vif : saura-t-il dire où il se cache ?"
+    versions:
+      - lieu: "Dedans ou dehors, assis en rond"
+        espace: "Un tapis, un coin de salle ou une pelouse où tout le monde s'assoit en cercle, épaule contre épaule"
+        mise_en_place: "Les enfants s'assoient en cercle, les mains derrière le dos ou posées sur les genoux, poings fermés. Un premier chercheur (un adulte au premier tour) s'assoit au centre. Apprenez d'abord la ronde ensemble, en la chantant deux fois sans jouer : « Il court, il court, le furet, le furet du bois, mesdames. Il court, il court, le furet, le furet du bois joli. Il est passé par ici, il repassera par là. »"
+        deroulement:
+          - "Le chercheur ferme les yeux pendant que vous donnez le furet à un joueur du cercle."
+          - "Tout le monde chante la ronde. Pendant la chanson, le furet passe de main en main derrière les dos, dans un sens ou dans l'autre. Tous les joueurs font semblant de passer quelque chose, même ceux qui n'ont rien."
+          - "À la fin de la chanson, tout le monde s'arrête, les poings fermés devant soi."
+          - "Le chercheur montre un poing en disant : « Le furet est là ! » Le joueur ouvre la main."
+          - "S'il a trouvé, le joueur qui tenait le furet devient le chercheur. Sinon, il a droit à deux autres essais, puis on montre où était le furet et on rejoue en changeant de chercheur."
+      - lieu: "Avec la ficelle, pour les 6-8 ans"
+        espace: "Le même cercle, assis ou debout, chacun tenant la ficelle à deux mains"
+        mise_en_place: "Enfilez l'anneau sur la ficelle et nouez-la en boucle. Tous les joueurs tiennent la ficelle, les mains côte à côte, et l'anneau est caché sous les mains de l'un d'eux. Le chercheur est au centre."
+        deroulement:
+          - "Pendant la chanson, l'anneau glisse le long de la ficelle, de main en main, caché sous les doigts. Toutes les mains bougent sans arrêt le long de la ficelle pour tromper le chercheur."
+          - "Le chercheur peut dire « Stop ! » à tout moment, même au milieu de la chanson, et toucher une paire de mains."
+          - "S'il a trouvé l'anneau, il prend la place du joueur. Sinon, la chanson reprend où elle s'était arrêtée."
+    regles:
+      - "Tout le monde fait semblant de passer le furet, tout le temps : c'est ce qui rend le jeu difficile."
+      - "On ne lance jamais le furet : il passe de la main à la main."
+      - "On reste assis à sa place pendant toute la chanson."
+      - "Personne n'est éliminé : on peut être chercheur plusieurs fois, et chacun le sera au moins une fois."
+    adapter:
+      - "3-4 ans : l'adulte reste au centre pour les premiers tours et le furet ne passe que dans un seul sens. On peut le passer devant soi, les mains bien visibles, et c'est le chercheur qui ferme les yeux pendant la chanson."
+      - "5-6 ans : le jeu tel quel, avec un objet passé derrière le dos et trois essais pour le chercheur."
+      - "7-8 ans : la version à la ficelle, ou deux furets en même temps, et le chercheur doit trouver les deux."
+    securite:
+      - "Pour les moins de 4 ans, choisissez un objet trop gros pour être avalé : un gros bouchon ou une balle en mousse de la taille d'un poing, jamais une bille ni une perle."
+      - "Avec la ficelle, on ne l'enroule jamais autour des doigts, du poignet ou du cou, et on la range dès la fin du jeu."
+    fin: "Au dernier tour, le furet s'endort : on chante la ronde de plus en plus doucement, jusqu'à ne plus faire que bouger les lèvres, puis le dernier chercheur va réveiller le furet en ouvrant doucement toutes les mains, une par une."
