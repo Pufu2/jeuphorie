@@ -1052,7 +1052,7 @@ jeux:
     materiel_tags: [sans-materiel]
     but: "Faire passer le furet en secret le long du cercle sans que le chercheur, au centre, découvre qui le tient."
     materiel:
-      - "Un petit objet qui tient dans une main fermée : une noix, un gros bouchon, une bague de rideau, un galet"
+      - "Un petit objet qui tient dans une main fermée : une petite balle en mousse, un gros bouchon, une bague de rideau, un galet"
       - "Pour les plus grands : une ficelle de 3 à 5 m, nouée en boucle, avec un anneau enfilé dessus"
     histoire: "Le furet est un petit animal vif qui file dans les bois sans qu'on puisse jamais l'attraper. Ici, le furet court de main en main : il est passé par ici, il repassera par là… Celui qui est au milieu du bois a l'oreille fine et l'œil vif : saura-t-il dire où il se cache ?"
     versions:
