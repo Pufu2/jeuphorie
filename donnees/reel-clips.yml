@@ -24,3 +24,8 @@ reels:
     - {id: 328170, url: "https://cdn.pixabay.com/video/2026/01/16/328170_medium.mp4", page: "https://pixabay.com/videos/id-328170/"}
     - {id: 387358, url: "https://cdn.pixabay.com/video/2026/11/05/387358_medium.mp4", page: "https://pixabay.com/videos/id-387358/"}
     - {id: 328172, url: "https://cdn.pixabay.com/video/2026/01/16/328172_medium.mp4", page: "https://pixabay.com/videos/id-328172/"}
+  "2026-12-20":  # Jeux de Noël en famille
+    - {id: 142308, url: "https://cdn.pixabay.com/video/2022/12/09/142308-779987327_medium.mp4", page: "https://pixabay.com/videos/id-142308/"}
+    - {id: 93402, url: "https://cdn.pixabay.com/video/2021/10/26/93402-640240143_medium.mp4", page: "https://pixabay.com/videos/id-93402/"}
+    - {id: 32386, url: "https://cdn.pixabay.com/video/2020/02/15/32386-392248819_medium.mp4", page: "https://pixabay.com/videos/id-32386/"}
+    - {id: 190776, url: "https://cdn.pixabay.com/video/2023/11/26/190776-888535446_medium.mp4", page: "https://pixabay.com/videos/id-190776/"}
