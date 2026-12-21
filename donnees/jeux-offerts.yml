@@ -1085,3 +1085,90 @@ jeux:
       - "Pour les moins de 4 ans, choisissez un objet trop gros pour être avalé : un gros bouchon ou une balle en mousse de la taille d'un poing, jamais une bille ni une perle."
       - "Avec la ficelle, on ne l'enroule jamais autour des doigts, du poignet ou du cou, et on la range dès la fin du jeu."
     fin: "Au dernier tour, le furet s'endort : on chante la ronde de plus en plus doucement, jusqu'à ne plus faire que bouger les lèvres, puis le dernier chercheur va réveiller le furet en ouvrant doucement toutes les mains, une par une."
+
+  - id: nombre-mystere
+    ajoute: "2026-12-22"
+    nom: Le nombre mystère
+    accroche: "Un joueur pense à un nombre, l'autre le cherche. « C'est plus ! », « C'est moins ! » : en combien d'essais le trouverez-vous ?"
+    age_min: 5
+    age_max: 12
+    joueurs: [2, 8]
+    duree: 10
+    lieux: [voiture, interieur]
+    moments: [attente, calme]
+    energie: calme
+    materiel_tags: [sans-materiel]
+    but: "Trouver le nombre mystère en posant le moins de questions possible."
+    materiel:
+      - "Rien. Facultatif : un papier et un crayon pour noter le nombre secret, ou compter les essais"
+    versions:
+      - lieu: "En voiture, en file d'attente, en salle d'attente"
+        espace: "Aucun : on joue assis, à voix normale"
+        mise_en_place: "Choisissez qui fait deviner le premier, et annoncez les bornes du jeu : « Un nombre entre 1 et 20 », ou « entre 1 et 100 » avec les plus grands. Celui qui fait deviner choisit son nombre en silence. Il peut l'écrire sur un papier plié, pour prouver à la fin qu'il ne l'a pas changé."
+        deroulement:
+          - "Le chercheur propose un nombre : « 12 ? »"
+          - "Celui qui fait deviner répond seulement « C'est plus ! », « C'est moins ! » ou « Trouvé ! »."
+          - "Le chercheur propose un autre nombre, et ainsi de suite. Tout le monde compte les essais à voix haute."
+          - "Quand le nombre est trouvé, on annonce le nombre d'essais, puis on échange les rôles."
+          - "À plusieurs, les chercheurs proposent chacun leur tour : celui qui trouve le nombre devient celui qui fait deviner."
+    regles:
+      - "On ne change jamais son nombre en cours de partie."
+      - "On répond honnêtement et tout de suite : pas d'indice en plus, pas de piège."
+      - "Le nombre doit rester dans les bornes annoncées."
+      - "On n'a pas le droit de proposer un nombre déjà éliminé : il faut écouter les réponses précédentes."
+    adapter:
+      - "5-6 ans : un nombre entre 1 et 10, et l'on peut montrer les nombres sur ses doigts. L'adulte aide à se souvenir de ce qui a déjà été dit."
+      - "7-9 ans : entre 1 et 50, puis entre 1 et 100. On note le record de la voiture : le moins d'essais pour trouver."
+      - "10-12 ans : entre 1 et 1 000, ou un nombre avec une virgule entre 1 et 10. Demandez-leur s'ils peuvent toujours trouver en moins de dix essais, et comment."
+    securite:
+      - "En voiture, le conducteur peut jouer à voix haute, mais ne note jamais rien et ne regarde jamais un papier."
+    fin: "Pour la dernière partie, c'est l'enfant le plus jeune qui fait deviner à toute la voiture, et les autres doivent trouver ensemble, en se mettant d'accord à voix basse avant chaque proposition."
+
+  - id: guetteur-immobile
+    ajoute: "2026-12-24"
+    nom: Le guetteur immobile
+    accroche: "Le guetteur compte les yeux fermés et ne bouge plus les pieds. Les autres se cachent dans la forêt, tout près : à chaque manche, ils doivent se rapprocher sans se faire voir."
+    age_min: 5
+    age_max: 12
+    joueurs: [5, 25]
+    duree: 25
+    lieux: [foret, jardin, exterieur]
+    moments: [defoulement, calme]
+    energie: moyenne
+    materiel_tags: [nature]
+    but: "Se cacher de plus en plus près du guetteur sans qu'il puisse vous voir ni vous nommer."
+    materiel:
+      - "Rien, ou un foulard pour marquer la place du guetteur (noué à un arbre ou posé au sol)"
+      - "Un sifflet pour l'adulte"
+    histoire: "Dans la forêt, le hibou guette depuis sa branche. Il voit tout, mais il ne peut pas tourner la tête bien loin. Les petits animaux le savent : ils se faufilent derrière les troncs, se tapissent dans les fougères et s'approchent, toujours plus près, sans un bruit."
+    versions:
+      - lieu: "En forêt ou dans un bois clair"
+        espace: "Une zone de sous-bois de 30 m de rayon environ, avec des troncs, des buissons et quelques creux, délimitée par des repères visibles"
+        mise_en_place: "Avant de jouer, faites le tour des limites avec le groupe : un gros arbre, un chemin, une barrière. Le guetteur (un adulte au premier tour) se place au centre, sur un point marqué par un foulard. Il n'en bougera pas les pieds de toute la manche."
+        deroulement:
+          - "Le guetteur ferme les yeux et compte lentement jusqu'à trente. Pendant ce temps, les joueurs se cachent, à moins de trente pas de lui, sans dépasser les limites."
+          - "Règle d'or : chaque caché doit pouvoir voir un petit bout du guetteur depuis sa cachette. On ne se cache pas derrière un rocher où l'on ne voit plus rien."
+          - "Le guetteur ouvre les yeux. Sans bouger les pieds, il peut tourner, se pencher, s'accroupir, se mettre sur la pointe des pieds. Quand il voit un joueur et peut le décrire, il dit : « Je vois Lucas, derrière le grand chêne ! »"
+          - "Un joueur vu sort de sa cachette et vient s'asseoir près du guetteur : il devient son aide et peut lui souffler à voix basse ce qu'il voit."
+          - "Quand le guetteur ne voit plus personne, il ferme les yeux et compte jusqu'à vingt. Les joueurs encore cachés doivent changer de cachette en se rapprochant, puis jusqu'à dix, et ainsi de suite."
+          - "Le dernier joueur caché, souvent à quelques pas du guetteur, gagne la manche et devient le guetteur suivant."
+      - lieu: "Dans un jardin ou un parc"
+        espace: "Un jardin avec des haies, des arbres et du mobilier de jardin, ou un coin de parc arboré"
+        mise_en_place: "Même jeu, sur une zone plus petite : vingt pas de rayon. Retirez ou signalez ce qui ne doit pas servir de cachette (abri de jardin, voitures, bassin)."
+        deroulement:
+          - "Même jeu, avec des comptes plus courts : vingt, puis quinze, puis dix."
+          - "Dans un petit jardin, le guetteur a droit à un seul pas dans n'importe quelle direction, une fois par manche."
+    regles:
+      - "Le guetteur ne bouge pas les pieds. S'il en bouge un, la manche reprend au compte précédent."
+      - "Un joueur vu doit être nommé et décrit (où il est, ce qu'il porte) : un simple « je vois quelqu'un » ne compte pas."
+      - "On se cache dans les limites, et toujours en voyant un petit bout du guetteur."
+      - "Aucun joueur n'est éliminé longtemps : les joueurs vus deviennent les aides du guetteur jusqu'à la manche suivante."
+    adapter:
+      - "5-6 ans : le guetteur compte jusqu'à quinze, et la zone de jeu est petite et bien visible. Un adulte cache les plus petits avec eux au premier tour."
+      - "7-9 ans : le jeu tel quel, en trois comptes successifs."
+      - "10-12 ans : à chaque nouveau compte, les cachés doivent se rapprocher d'au moins cinq pas, et le dernier caché doit toucher le foulard du guetteur pendant que celui-ci compte jusqu'à cinq."
+    securite:
+      - "Reconnaissez la zone avant de jouer : pas de cachette dans les ronces, les orties, les fossés ou au bord de l'eau. Rappelez qu'on ne grimpe pas aux arbres."
+      - "Tout le monde reste à portée de voix. Au coup de sifflet de l'adulte, tous les joueurs reviennent au guetteur, même en pleine manche, et l'on compte les enfants."
+      - "Après le jeu en forêt, vérifiez l'absence de tiques sur la peau, en particulier derrière les oreilles, dans le cou et derrière les genoux."
+    fin: "Pour finir, tout le groupe joue à l'envers : les enfants deviennent les guetteurs, assis en cercle dos à dos, et l'adulte essaie de s'approcher de la troupe sans être vu. S'il touche le cercle sans avoir été nommé, il a gagné."
