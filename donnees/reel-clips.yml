@@ -29,3 +29,8 @@ reels:
     - {id: 93402, url: "https://cdn.pixabay.com/video/2021/10/26/93402-640240143_medium.mp4", page: "https://pixabay.com/videos/id-93402/"}
     - {id: 32386, url: "https://cdn.pixabay.com/video/2020/02/15/32386-392248819_medium.mp4", page: "https://pixabay.com/videos/id-32386/"}
     - {id: 190776, url: "https://cdn.pixabay.com/video/2023/11/26/190776-888535446_medium.mp4", page: "https://pixabay.com/videos/id-190776/"}
+  "2026-12-27":  # Le défilé des statues
+    - {id: 13101, url: "https://cdn.pixabay.com/video/2017/11/28/13101-245530613_medium.mp4", page: "https://pixabay.com/videos/id-13101/"}
+    - {id: 183136, url: "https://cdn.pixabay.com/video/2023/10/01/183136-870151786_medium.mp4", page: "https://pixabay.com/videos/id-183136/"}
+    - {id: 87831, url: "https://cdn.pixabay.com/video/2021/09/08/87831-602894453_medium.mp4", page: "https://pixabay.com/videos/id-87831/"}
+    - {id: 13948, url: "https://cdn.pixabay.com/video/2018/01/27/13948-253035808_medium.mp4", page: "https://pixabay.com/videos/id-13948/"}
