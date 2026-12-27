@@ -30,6 +30,8 @@ def insecables(texte):
 
 
 def lignes(d, texte, f, largeur):
+    if "\n" in (texte or ""):  # une liste ou des paragraphes : chaque ligne est coupée à part
+        return [l for par in texte.split("\n") if par.strip() for l in lignes(d, par, f, largeur)]
     out, cour = [], ""
     for m in (x for x in insecables(texte).split(" ") if x):
         essai = (cour + " " + m).strip()
