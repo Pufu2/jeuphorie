@@ -1172,3 +1172,101 @@ jeux:
       - "Tout le monde reste à portée de voix. Au coup de sifflet de l'adulte, tous les joueurs reviennent au guetteur, même en pleine manche, et l'on compte les enfants."
       - "Après le jeu en forêt, vérifiez l'absence de tiques sur la peau, en particulier derrière les oreilles, dans le cou et derrière les genoux."
     fin: "Pour finir, tout le groupe joue à l'envers : les enfants deviennent les guetteurs, assis en cercle dos à dos, et l'adulte essaie de s'approcher de la troupe sans être vu. S'il touche le cercle sans avoir été nommé, il a gagné."
+
+  - id: grande-lessive
+    ajoute: "2026-12-29"
+    nom: La grande lessive
+    accroche: "Tout le linge est sorti de la machine, mélangé sur le sol ! Les petits trient les foulards par couleur, les étendent, puis les plient pour les ranger."
+    age_min: 3
+    age_max: 5
+    joueurs: [3, 12]
+    duree: 15
+    lieux: [interieur, jardin]
+    moments: [calme]
+    energie: calme
+    materiel_tags: [foulards, cerceaux]
+    but: "Trier tout le linge par couleur, puis l'étendre et le ranger avant que la cloche de la fin de lessive sonne."
+    materiel:
+      - "Une vingtaine de foulards de trois ou quatre couleurs (ou des chiffons, des chaussettes propres dépareillées)"
+      - "Un cerceau, un carton ou un panier par couleur, avec un foulard de cette couleur posé dedans pour servir de modèle"
+      - "Facultatif : une corde tendue à hauteur d'enfant, ou le dossier de quelques chaises, et des pinces à linge en bois"
+    histoire: "Oh là là ! La machine à laver vient de finir, et tout le linge est tombé par terre, tout mélangé. Il faut vite le trier, l'étendre au soleil et le plier avant que les propriétaires reviennent le chercher."
+    versions:
+      - lieu: "Dans une salle ou sur un tapis"
+        espace: "Un coin dégagé de 3 m sur 3, sans meuble au milieu"
+        mise_en_place: "Posez les cerceaux en ligne contre un mur, chacun avec son foulard modèle. Éparpillez les autres foulards sur le sol, bien mélangés. Les enfants attendent assis de l'autre côté du linge, en face des cerceaux."
+        deroulement:
+          - "Racontez l'histoire de la machine à laver, puis donnez le signal : « Au travail, les blanchisseurs ! »"
+          - "Chaque enfant ramasse un seul foulard à la fois, le porte en marchant jusqu'au cerceau de la même couleur et le pose dedans."
+          - "Quand tout est trié, on vérifie ensemble chaque cerceau : « Y a-t-il un intrus dans le linge rouge ? » Celui qui le voit le remet à la bonne place."
+          - "Ensuite, on étend : chaque enfant prend un foulard et l'accroche sur la corde ou le pose sur le dossier d'une chaise, bien à plat."
+          - "« Le soleil a tout séché ! » Chacun reprend un foulard, le plie en deux puis encore en deux, et le range en pile dans son cerceau."
+      - lieu: "Dehors, au jardin"
+        espace: "Un coin d'herbe sèche, avec une corde tendue entre deux arbres ou deux poteaux, à hauteur d'épaule d'enfant"
+        mise_en_place: "Comme dans la salle. Les foulards sont éparpillés dans l'herbe, un peu plus loin des cerceaux, pour marcher davantage."
+        deroulement:
+          - "Le même déroulement, mais on étend sur la vraie corde, avec des pinces à linge : c'est la partie que les petits préfèrent."
+          - "Le vent qui fait tomber un foulard ? On le ramasse et on le raccroche, c'est le métier de blanchisseur."
+    regles:
+      - "Un seul foulard à la fois dans les mains."
+      - "On marche, on ne court pas : le linge propre ne doit pas retomber par terre."
+      - "Personne ne prend un foulard des mains d'un autre."
+      - "On cherche les erreurs ensemble, sans gronder celui qui s'est trompé : on dit juste « Celui-là, il va où ? »"
+    adapter:
+      - "3 ans : deux couleurs seulement et une dizaine de foulards. L'adulte trie avec eux en nommant les couleurs à voix haute. On saute le pliage, ou on le fait en un seul geste."
+      - "4 ans : trois couleurs, et l'on ajoute le pliage en deux."
+      - "5 ans : quatre couleurs, ou un tri par taille (grands et petits) en plus de la couleur. Un enfant devient le chef de la lessive qui vérifie les cerceaux."
+    securite:
+      - "Avec les pinces à linge, montrez comment les ouvrir sans pincer les doigts, et restez à côté des plus petits."
+      - "La corde est tendue à hauteur d'épaule d'enfant, jamais à hauteur du cou, et retirée dès la fin du jeu."
+      - "On ne met jamais un foulard autour du cou ni sur la tête d'un camarade."
+    fin: "Quand toutes les piles sont faites, la cloche de la fin de lessive sonne (vous faites « Ding ! »). Les blanchisseurs s'allongent sur le dos, un foulard plié posé sur le ventre, et regardent le foulard monter et descendre avec leur respiration pendant quelques secondes."
+
+  - id: animaux-de-la-nuit
+    ajoute: "2026-12-31"
+    nom: Les animaux de la nuit
+    accroche: "La nuit tombe sur la forêt. Chacun devient un animal en secret et, les yeux fermés, doit retrouver son compagnon rien qu'en écoutant son cri."
+    age_min: 4
+    age_max: 10
+    joueurs: [8, 24]
+    duree: 20
+    lieux: [interieur, gymnase]
+    moments: [veillee, calme]
+    energie: calme
+    materiel_tags: [sans-materiel]
+    but: "Retrouver l'autre animal de la même espèce en se guidant seulement à l'oreille."
+    materiel:
+      - "Rien. Il faut un nombre pair de joueurs : s'il en manque un, un adulte joue."
+      - "Facultatif : de petits papiers avec un dessin d'animal, deux fois chaque animal, pour ceux qui ne veulent pas entendre le nom à l'oreille"
+    histoire: "Quand la nuit tombe sur la forêt, on n'y voit plus rien. Les animaux qui se sont perdus s'appellent doucement pour se retrouver avant de dormir : la chouette répond à la chouette, la grenouille à la grenouille, le grillon au grillon."
+    versions:
+      - lieu: "Dans une salle, en veillée"
+        espace: "Une salle vide d'au moins 6 m sur 6, sans meuble, sans marche ni pilier au milieu. Lumière tamisée, jamais le noir complet."
+        mise_en_place: "Choisissez autant d'animaux que la moitié des joueurs, avec des cris faciles et doux : la chouette (« hou-hou »), la grenouille (« croâ »), le grillon (« cri-cri »), le chat (« miaou »), la vache (« meuh »), le mouton (« bêê »)… Faites d'abord le tour des cris tous ensemble, à voix basse. Puis passez derrière chaque enfant et chuchotez-lui son animal : deux enfants ont toujours le même."
+        deroulement:
+          - "Les joueurs se répartissent dans la salle, loin de leurs voisins, et ferment les yeux. Ils mettent les mains devant eux, paumes en avant, à hauteur de poitrine : ce sont leurs pare-chocs."
+          - "« La nuit tombe sur la forêt… » Au signal, chacun avance très lentement en faisant doucement le cri de son animal, et écoute."
+          - "Quand on croit entendre son compagnon, on se dirige vers lui. Quand deux joueurs se touchent les mains, chacun fait son cri : si c'est le même animal, ils se prennent la main et ouvrent les yeux."
+          - "Les paires trouvées vont s'asseoir sans bruit le long du mur, et regardent les autres en silence."
+          - "Quand tout le monde a retrouvé son compagnon, on rejoue avec de nouveaux animaux."
+      - lieu: "Dans un gymnase, avec plus de joueurs"
+        espace: "La moitié du gymnase, délimitée par des plots ou des bancs couchés, loin des murs et des agrès"
+        mise_en_place: "Comme dans la salle, mais avec des familles de trois ou quatre animaux au lieu des paires."
+        deroulement:
+          - "Le même déroulement : la famille se forme en se tenant la main, et continue à avancer ensemble, yeux fermés, pour retrouver ceux qui manquent."
+          - "Quand la famille est complète, elle ouvre les yeux et va s'asseoir dans son terrier, le long du mur."
+    regles:
+      - "On marche toujours très lentement, les mains en pare-chocs."
+      - "On ne fait que son cri, à voix douce : pas de mots, pas de prénoms."
+      - "On ne triche pas en ouvrant les yeux. Celui qui a peur peut garder les yeux mi-clos ou donner la main à un adulte : ce n'est pas tricher."
+      - "Une paire trouvée ne parle plus et ne souffle pas d'indice aux autres."
+    adapter:
+      - "4-5 ans : quatre ou cinq paires seulement, des animaux très connus, et l'on peut jouer les yeux ouverts en se cachant le visage derrière les mains. L'adulte avance au milieu d'eux."
+      - "6-8 ans : le jeu tel quel, avec six à dix paires."
+      - "9-10 ans : des animaux plus difficiles (le hibou et la chouette, le loup et le chien), ou un cri inventé par l'enfant, qu'il garde secret jusqu'au début de la partie."
+    securite:
+      - "Retirez tout ce qui peut faire trébucher ou cogner : chaises, sacs, tapis qui glissent. Un adulte se tient près de chaque mur et arrête doucement ceux qui s'en approchent."
+      - "Gardez une veilleuse allumée : un enfant qui veut voir doit toujours pouvoir ouvrir les yeux."
+      - "Mains toujours à hauteur de poitrine, jamais en avant au niveau du visage, et on ne court jamais."
+      - "Ne bandez pas les yeux : chacun garde le droit de les ouvrir à tout moment."
+    fin: "Toutes les familles sont rentrées. L'adulte éteint ou baisse encore un peu la lumière et dit : « Dans la forêt, tout le monde dort. » Chaque paire fait une dernière fois son cri, de plus en plus doucement, l'une après l'autre, jusqu'au silence."
